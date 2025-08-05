@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 15 Pro Max</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="iphone-frame">
+            <!-- Side Buttons -->
+            <div class="side-button power"></div>
+            <div class="side-button volume volume-up"></div>
+            <div class="side-button volume volume-down"></div>
+            <div class="iphone">
+                <!-- Dynamic Island with camera and speaker -->
+                <div class="dynamic-island">
+                    <div class="island-camera"></div>
+                    <div class="island-speaker"></div>
+                </div>
+                <!-- Screen with wallpaper -->
+                <div class="screen">
+                    <div class="wallpaper"></div>
+                    <!-- Status Bar -->
+                    <div class="status-bar">
+                        <div class="time">9:41</div>
+                        <div class="status-icons">
+                            <div class="battery"></div>
+                            <span class="battery-percent" id="batteryPercent"></span>
+                        </div>
+                    </div>
+                    <!-- Home Screen -->
+                    <div class="home-screen">
+                        <!-- App Grid -->
+                        <div class="app-grid">
+                            <div class="app" style="background: linear-gradient(135deg, #FF6B6B, #FF8E8E);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/phone.png" alt="Phone">
+                                <div class="app-name">Phone</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #4ECDC4, #44A08D);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/sms.png" alt="Messages">
+                                <div class="app-name">Messages</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #45B7D1, #96C93D);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/apple-mail.png" alt="Mail">
+                                <div class="app-name">Mail</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #FFA726, #FF7043);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/safari--v1.png" alt="Safari">
+                                <div class="app-name">Safari</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #AB47BC, #8E24AA);" onclick="openCamera()">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/camera.png" alt="Camera">
+                                <div class="app-name">Camera</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #26A69A, #00897B);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/settings.png" alt="Settings">
+                                <div class="app-name">Settings</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #FF7043, #E64A19);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/musical-notes.png" alt="Music">
+                                <div class="app-name">Music</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #7E57C2, #5E35B1);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/app-store.png" alt="App Store">
+                                <div class="app-name">App Store</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #42A5F5, #1976D2);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/map-marker.png" alt="Maps">
+                                <div class="app-name">Maps</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #66BB6A, #388E3C);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/heart-with-pulse.png" alt="Health">
+                                <div class="app-name">Health</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #FFB74D, #F57C00);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/calendar.png" alt="Calendar">
+                                <div class="app-name">Calendar</div>
+                            </div>
+                            <div class="app" style="background: linear-gradient(135deg, #F06292, #C2185B);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/picture.png" alt="Photos">
+                                <div class="app-name">Photos</div>
+                            </div>
+                        </div>
+                        <!-- Dock -->
+                        <div class="dock">
+                            <div class="dock-app" style="background: linear-gradient(135deg, #FF6B6B, #FF8E8E);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/phone.png" alt="Phone">
+                            </div>
+                            <div class="dock-app" style="background: linear-gradient(135deg, #4ECDC4, #44A08D);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/sms.png" alt="Messages">
+                            </div>
+                            <div class="dock-app" style="background: linear-gradient(135deg, #45B7D1, #96C93D);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/apple-mail.png" alt="Mail">
+                            </div>
+                            <div class="dock-app" style="background: linear-gradient(135deg, #FFA726, #FF7043);">
+                                <img class="app-icon-img" src="https://img.icons8.com/ios-filled/50/ffffff/safari--v1.png" alt="Safari">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Camera Screen (hidden by default) -->
+                    <div class="camera-screen-phone" id="cameraScreenPhone" style="display: none;">
+                        <div class="camera-header-phone">
+                            <div class="camera-controls-phone">
+                                <button class="camera-btn-phone close-btn-phone" onclick="closeCamera()">✕</button>
+                                <button class="camera-btn-phone flash-btn-phone">⚡</button>
+                            </div>
+                            <div class="camera-time-phone">9:41</div>
+                            <div class="camera-controls-phone">
+                                <button class="camera-btn-phone settings-btn-phone">⚙</button>
+                            </div>
+                        </div>
+                        <video id="cameraVideoPhone" autoplay playsinline></video>
+                        <div class="camera-footer-phone">
+                            <div class="camera-controls-bottom-phone">
+                                <button class="camera-btn-phone gallery-btn-phone">📷</button>
+                                <button class="camera-btn-phone capture-btn-phone" onclick="capturePhoto()">●</button>
+                                <button class="camera-btn-phone switch-btn-phone" onclick="switchCamera()">🔄</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Home Indicator -->
+                <div class="home-indicator"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Shadow under phone -->
+    <div class="iphone-shadow"></div>
+</div>
+<script src="clock.js"></script>
+<script src="camera.js"></script>
+</body>
+</html>
